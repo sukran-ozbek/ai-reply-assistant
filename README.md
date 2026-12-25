@@ -8,7 +8,7 @@ ReplyDesk turns an incoming customer message into three things a busy front desk
 
 A person always reviews the draft before sending it. The assistant never invents prices, hours or availability: if the business details don't say it, the draft leaves a `[placeholder]`.
 
-> **Live demo:** _add your Vercel link here_
+> **Live demo:** [ai-reply-assistant-six-opal.vercel.app](https://ai-reply-assistant-six-opal.vercel.app) (runs in demo mode until an API key is added)
 >
 > ![ReplyDesk screenshot](docs/screenshot.png)
 > _Add a screenshot to `docs/screenshot.png` after your first run._
